@@ -98,7 +98,7 @@ use_repo(go_deps, "com_github_spf13_cobra", "com_github_spf13_viper", "com_githu
 oci = use_extension("@rules_oci//oci:extensions.bzl", "oci")
 oci.pull(
     name = "distroless_base",
-    digest = "sha256:f5e95195e998742ff590b7569bae479accce1226e51ae6c3118954030121cdcb",
+    digest = "sha256:923cd61432dc06a56a66d41059814c462411d341c2e5aec92f3f281667a6dd69",
     image = "gcr.io/distroless/base",
     platforms = [
         "linux/amd64",
